@@ -1,0 +1,10 @@
+{
+  "Packages": [
+    "CrtC360InUiV2",
+    "CrtCustomer360AI",
+    "CrtCustomer360App",
+    "CrtCustomer360Mobile"
+  ],
+  "ApplicationVersion": "10.1.796",
+  "IgnorePackages": []
+}
